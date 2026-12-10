@@ -2,7 +2,7 @@ import os
 import shutil
 
 import pytest
-from playwright.sync_api import Page
+from playwright.sync_api import Page, expect
 
 from configs.settings import TEST_APP_URL
 
@@ -22,11 +22,15 @@ class TestFileDownload:
 
         page.get_by_role("link", name="File Download", exact=True).click()
         file_link = page.get_by_role("link", name=TEST_FILE, exact=True)
+        expect(file_link).to_be_visible()
 
         downloaded_file_path = os.path.join(DOWNLOAD_DIR, TEST_FILE)
 
-        # wait until the file is fully downloaded along the specific downloaded_file_path
-        
-        # assert that file downloaded
+        try:
+            with page.expect_download() as download_info:
+                file_link.click()
+            download_info.value.save_as(downloaded_file_path)
 
-        # cleanup: delete the DOWNLOAD_DIR folder along with all its contents
+            assert os.path.isfile(downloaded_file_path), f"File {TEST_FILE} was not downloaded"
+        finally:
+            shutil.rmtree(DOWNLOAD_DIR)
