@@ -16,6 +16,8 @@ class TestMultipleWindows:
 
         click_here_link = page.get_by_role("link", name="Click Here")
 
-        # click 'Click Here' link and wait until new window opened
-        
-        # expect that new window text is displayed
+        with page.expect_popup() as new_window_info:
+            click_here_link.click()
+        new_window = new_window_info.value
+
+        expect(new_window.get_by_role("heading", name=NEW_WINDOW_TEXT)).to_be_visible()
