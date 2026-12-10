@@ -17,6 +17,7 @@ class TestFileUpload:
 
         page.get_by_role("link", name="File Upload").click()
 
-        # upload file with TEST_FILE_PATH path
+        page.locator("#file-upload").set_input_files(TEST_FILE_PATH)
+        page.get_by_role("button", name="Upload").click()
 
-        # expect that TEST_FILE on Upload page is correct
+        expect(page.locator("#uploaded-files")).to_have_text(TEST_FILE)
