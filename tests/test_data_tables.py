@@ -15,7 +15,8 @@ class TestDataTables:
 
         page.get_by_role("link", name="Sortable Data Tables").click()
 
-        due_cells = page.locator("#table2 .dues")
+        due_cells = page.locator("#table2 tbody .dues")
+        due_cells.first.wait_for()
 
         total_sum = 0.0
 
