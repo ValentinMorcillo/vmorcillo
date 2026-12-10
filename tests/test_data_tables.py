@@ -15,11 +15,13 @@ class TestDataTables:
 
         page.get_by_role("link", name="Sortable Data Tables").click()
 
-        # get Due column elements
+        due_cells = page.locator("#table2 .dues")
 
         total_sum = 0.0
 
-        # Get rows count in table.
-        # Loop through all rows, extracting values and removing currency symbols
+        rows_count = due_cells.count()
+        for row_index in range(rows_count):
+            due_text = due_cells.nth(row_index).inner_text()
+            total_sum += float(due_text.replace(CURRENCY_SYMBOL, ""))
 
         assert total_sum == EXPECTED_DUE_VALUE, f"Expected Due amount: {EXPECTED_DUE_VALUE}, Actual: {total_sum}"
