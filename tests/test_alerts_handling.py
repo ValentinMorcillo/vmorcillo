@@ -14,6 +14,7 @@ class TestAlertsHandling:
 
         page.get_by_role("link", name="JavaScript Alerts").click()
 
-        # accept alert
-  
-        # expect that successfulMessage is displayed
+        page.once("dialog", lambda dialog: dialog.accept())
+        page.get_by_role("button", name="Click for JS Alert").click()
+
+        expect(page.get_by_text(SUCCESS_ALERT_MSG)).to_be_visible()
