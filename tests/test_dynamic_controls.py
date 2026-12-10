@@ -19,8 +19,8 @@ class TestDynamicControls:
 
         input_field = page.locator("#input-example input")
 
-        # expect that input_field is enabled
+        expect(input_field).to_be_enabled()
 
-        # input random_string into input_field
+        input_field.fill(random_string)
 
-        # expect that random_string is displayed
+        expect(input_field).to_have_value(random_string)
