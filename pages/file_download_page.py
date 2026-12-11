@@ -14,7 +14,7 @@ class FileDownloadPage(BasePage):
         super().__init__(page, unique_element, "File Downloader page")
 
     def get_file_link(self, file_name: str) -> Label:
-        return Label(self.page, self.page.get_by_text(file_name), f"Download link for '{file_name}'")
+        return Label(self.page, self.page.get_by_text(file_name, exact=True), f"Download link for '{file_name}'")
 
     @step("Check if download link for file is displayed")
     def is_file_enabled(self, file_name: str) -> bool:
