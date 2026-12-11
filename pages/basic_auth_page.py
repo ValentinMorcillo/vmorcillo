@@ -15,5 +15,5 @@ class BasicAuthPage(BasePage):
 
     @step("Get authorization message")
     def get_auth_message(self) -> str:
-        # Get message:
-        pass
+        self._auth_message.state.wait_for_displayed()
+        return self._auth_message.get_text()
