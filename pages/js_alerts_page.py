@@ -1,6 +1,7 @@
 from playwright.sync_api import Page
 
 from framework.ui.decorators.decorators import step
+from framework.ui.elements.button import Button
 from framework.ui.elements.label import Label
 from framework.ui.pages.base_page import BasePage
 
@@ -11,7 +12,8 @@ class JavaScriptAlertsPage(BasePage):
         unique_element = Label(page, page.get_by_text("JavaScript Alerts", exact=True), "JavaScript Alerts Page Header")
         super().__init__(page, unique_element, "JavaScript Alerts Page")
 
-        # Add elements to interact with:
+        self._js_alert_button = Button(page, page.get_by_role("button", name="Click for JS Alert"), "JS Alert button")
+        self._result_message_lbl = Label(page, page.locator("#result"), "Result message")
 
     @step("Click the JS Alert button")
     def click_for_js_alert_button(self):

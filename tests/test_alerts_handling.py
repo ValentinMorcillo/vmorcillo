@@ -17,9 +17,14 @@ class TestAlertsHandling:
 
         browser.open_url(TEST_APP_URL)
 
-        # Navigate to 'JavaScript Alerts':
+        main_page = MainPage(browser.page)
+        main_page.click_navigation_link("JavaScript Alerts")
 
         js_alerts_page = JavaScriptAlertsPage(browser.page)
+        js_alerts_page.wait_for_page_to_load()
+        assert js_alerts_page.is_page_open(), "JavaScript Alerts page is not opened"
+
         js_alerts_page.click_for_js_alert_button()
 
-        # Add assertion to check successful message:
+        result_text = js_alerts_page.get_result_text()
+        assert result_text == SUCCESSFUL_MESSAGE, f"Expected '{SUCCESSFUL_MESSAGE}', but got '{result_text}'"
