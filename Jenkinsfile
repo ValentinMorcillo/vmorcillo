@@ -11,7 +11,6 @@ pipeline {
         // Source code
         REPO_URL           = 'https://github.com/ValentinMorcillo/vmorcillo.git'
         REPO_BRANCH        = 'task/unit_3_practice'
-        GIT_CREDENTIALS_ID = 'github-credentials'
 
 
         APP_IMAGE     = 'gprestes/the-internet'
@@ -33,7 +32,6 @@ pipeline {
                 deleteDir()
                 git branch: env.REPO_BRANCH,
                     url: env.REPO_URL,
-                    credentialsId: env.GIT_CREDENTIALS_ID
             }
         }
 
