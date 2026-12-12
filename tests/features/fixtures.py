@@ -4,6 +4,7 @@ from pathlib import Path
 from behave import fixture
 
 from framework.utils.config_parser import get_config_value
+from framework.utils.env_provider import EnvProvider
 
 PROJECT_ROOT_DIR = Path(__file__).parent.parent.parent.resolve()
 
@@ -36,3 +37,8 @@ def cleanup_download_dir(context, **kwargs):
     yield download_dir
     shutil.rmtree(download_dir, ignore_errors=True)
 
+
+@fixture
+def set_basic_auth(context):
+    context.browser.set_basic_authentication(EnvProvider.basic_auth_user(), EnvProvider.basic_auth_password())
+    yield
