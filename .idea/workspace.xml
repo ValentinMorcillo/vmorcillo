@@ -4,7 +4,41 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7bb435e9-5a9c-4cb2-9721-a2951a3b7041" name="Changes" comment="" />
+    <list default="true" id="7bb435e9-5a9c-4cb2-9721-a2951a3b7041" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configs/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/configs/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configs/test_data/configuration.json" beforeDir="false" afterPath="$PROJECT_DIR$/configs/test_data/configuration.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/framework/ui/browser/browser.py" beforeDir="false" afterPath="$PROJECT_DIR$/framework/ui/browser/browser.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/framework/ui/browser/dialog.py" beforeDir="false" afterPath="$PROJECT_DIR$/framework/ui/browser/dialog.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/framework/ui/elements/base_element.py" beforeDir="false" afterPath="$PROJECT_DIR$/framework/ui/elements/base_element.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/framework/ui/pages/base_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/framework/ui/pages/base_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/framework/utils/file_utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/framework/utils/file_utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/basic_auth_page.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/data_tables_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/pages/data_tables_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/dynamic_controls_page.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/file_download_page.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/file_upload_page.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/frame_pages/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/frame_pages/frames_page.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/frame_pages/nested_frames_page.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/js_alerts_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/pages/js_alerts_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/main_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/pages/main_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/multiple_windows_pages/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/multiple_windows_pages/new_window_page.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/multiple_windows_pages/open_new_window_page.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/resources/test_file.txt" beforeDir="false" afterPath="$PROJECT_DIR$/tests/resources/test_file.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_alerts_handling.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_basic_auth.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_data_tables.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_demo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_dynamic_controls.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_file_download.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_file_upload.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_multiple_windows.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_nested_frames.py" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,23 +54,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.6542403084459014" />
-      <entry key="MS500" value="3.439655258244178" />
-      <entry key="S2" value="4.793749986927653" />
-      <entry key="S5" value="7.112662369306954" />
-      <entry key="S10" value="9.839302193720666" />
-      <entry key="S30" value="18.282182249532244" />
-      <entry key="S60" value="27.716433689464782" />
-      <entry key="M2" value="38.51376393063486" />
-      <entry key="M5" value="62.79430668628993" />
-      <entry key="M10" value="97.99777668705138" />
-      <entry key="M15" value="125.74579186155765" />
-      <entry key="M30" value="176.5491038854247" />
-      <entry key="H1" value="218.56101996596536" />
-      <entry key="H2" value="246.27387051943512" />
-      <entry key="H4" value="262.29625965064844" />
-      <entry key="D1" value="276.92411115538624" />
-      <entry key="W1" value="279.5574015944504" />
+      <entry key="MS100" value="1.7575579339766798" />
+      <entry key="MS500" value="3.7204010260229525" />
+      <entry key="S2" value="4.621132334049937" />
+      <entry key="S5" value="4.8430653942219735" />
+      <entry key="S10" value="4.947711327926031" />
+      <entry key="S30" value="5.918845880018623" />
+      <entry key="S60" value="8.88464475744823" />
+      <entry key="M2" value="20.38615509361909" />
+      <entry key="M5" value="62.202591320053266" />
+      <entry key="M10" value="120.44975066987082" />
+      <entry key="M15" value="167.20639486084946" />
+      <entry key="M30" value="262.32253765793314" />
+      <entry key="H1" value="353.0439630657227" />
+      <entry key="H2" value="419.3318023644899" />
+      <entry key="H4" value="460.02316976731896" />
+      <entry key="D1" value="498.68655303953506" />
+      <entry key="W1" value="505.7998337044722" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -58,23 +92,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.596991840397952" />
-      <entry key="MS500" value="3.4154721666291556" />
-      <entry key="S2" value="4.785568606165362" />
-      <entry key="S5" value="7.108265104999152" />
-      <entry key="S10" value="9.836465813754677" />
-      <entry key="S30" value="18.28044564984461" />
-      <entry key="S60" value="27.715007344854886" />
-      <entry key="M2" value="38.51271483615892" />
-      <entry key="M5" value="62.79364185376962" />
-      <entry key="M10" value="97.99727589694591" />
-      <entry key="M15" value="125.74536518664505" />
-      <entry key="M30" value="176.5488023882756" />
-      <entry key="H1" value="218.56083190204032" />
-      <entry key="H2" value="246.27376405500493" />
-      <entry key="H4" value="262.29620280814714" />
-      <entry key="D1" value="276.9241011308683" />
-      <entry key="W1" value="279.55740014819395" />
+      <entry key="MS100" value="1.700791565613221" />
+      <entry key="MS500" value="3.6959247863431677" />
+      <entry key="S2" value="4.613468247471322" />
+      <entry key="S5" value="4.839846706565416" />
+      <entry key="S10" value="4.946067695149966" />
+      <entry key="S30" value="5.918204149651592" />
+      <entry key="S60" value="8.884152322740968" />
+      <entry key="M2" value="20.38558127169134" />
+      <entry key="M5" value="62.20193983049992" />
+      <entry key="M10" value="120.44913508593581" />
+      <entry key="M15" value="167.20582608715281" />
+      <entry key="M30" value="262.32208927859216" />
+      <entry key="H1" value="353.0436595142662" />
+      <entry key="H2" value="419.3316213594034" />
+      <entry key="H4" value="460.02307025605535" />
+      <entry key="D1" value="498.6865350240284" />
+      <entry key="W1" value="505.7998310931863" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -95,7 +129,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "task/unit__3__practice",
+    "git-widget-placeholder": "task/unit__5__practice",
     "last_opened_file_path": "/Users/valentinmorcillo/vmorcillo",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -106,7 +140,37 @@
     "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
   }
 }]]></component>
-  <component name="RunManager" selected="Python tests.pytest in tests">
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.test_file_download">
+    <configuration name="test_file_download" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tests/test_file_download.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="pytest in test_basic_auth.py" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
       <module name="vmorcillo" />
       <option name="ENV_FILES" value="" />
@@ -169,11 +233,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.test_file_download" />
         <item itemvalue="Python tests.pytest in tests" />
         <item itemvalue="Python tests.pytest in test_data_tables.py" />
         <item itemvalue="Python tests.pytest in test_basic_auth.py" />
         <item itemvalue="Python tests.pytest in tests" />
-        <item itemvalue="Python tests.pytest in test_basic_auth.py" />
       </list>
     </recent_temporary>
   </component>
@@ -195,7 +259,8 @@
       <workItem from="1796943197730" duration="3712000" />
       <workItem from="1796950296978" duration="21000" />
       <workItem from="1796995426087" duration="31000" />
-      <workItem from="1797029367357" duration="334000" />
+      <workItem from="1797029367357" duration="2454000" />
+      <workItem from="1797087506948" duration="301000" />
     </task>
     <servers />
   </component>

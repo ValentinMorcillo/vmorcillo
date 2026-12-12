@@ -15,6 +15,6 @@ class OpenNewWindowPage(BasePage):
 
         self._click_here_link = Button(page, page.get_by_role("link", name="Click Here"), "Click Here link")
 
-    @step("Click 'Click Here' link and switch to the opened window")
-    def click_here_link_and_switch_to_new_window(self) -> Page:
-        return self.click_and_switch_to_new_tab(self._click_here_link)
+    @step("Click 'Click Here' link")
+    def click_here_link(self) -> None:
+        self._click_here_link.click()

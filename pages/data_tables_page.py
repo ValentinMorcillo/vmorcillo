@@ -1,4 +1,5 @@
-from typing import List
+import logging
+from typing import List, Dict
 
 from playwright.sync_api import Page
 
@@ -7,18 +8,27 @@ from framework.ui.elements.label import Label
 from framework.ui.elements.table import Table
 from framework.ui.pages.base_page import BasePage
 
-DUE_COLUMN_NAME = "Due"
+logger = logging.getLogger(__name__)
+
+CURRENCY_SYMBOL = "$"
 
 
 class DataTablesPage(BasePage):
 
     def __init__(self, page: Page):
-        unique_element = Label(page, page.get_by_text("Data Tables", exact=True), "Data Tables Header")
-        super().__init__(page, unique_element, "Data Tables Page")
+        header_locator = Label(page, page.locator('h3:has-text("Data Tables")'), "Data Tables Page Header")
+        super().__init__(page, header_locator, "Data Tables Page")
 
-        self._table_1 = Table(page, page.locator("table#table1"), "Table 1")
+        self._table_1 = Table(page, "table#table1", "Table 1")
 
-    @step("Get Due column values")
-    def get_due_column_values(self) -> List[str]:
-        table_content = self._table_1.parse_table_content()
-        return [row[DUE_COLUMN_NAME] for row in table_content]
+    @step("Wait for Table #1 to be visible and parse its content")
+    def get_table1_content(self) -> List[Dict[str, str]]:
+        self._table_1.state.wait_for_displayed()
+        return self._table_1.parse_table_content()
+
+    @step("Calculate the total value in the 'Due' column")
+    def get_total_due_value(self, content: List[Dict[str, str]]) -> float:
+        total_due = sum(float(row["Due"].replace(CURRENCY_SYMBOL, "").strip())
+                        for row in content)
+        logger.info(f"Total Due amount: {total_due}{CURRENCY_SYMBOL}")
+        return total_due

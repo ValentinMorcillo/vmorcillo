@@ -9,17 +9,23 @@ from framework.ui.pages.base_page import BasePage
 class JavaScriptAlertsPage(BasePage):
 
     def __init__(self, page: Page):
-        unique_element = Label(page, page.get_by_text("JavaScript Alerts", exact=True), "JavaScript Alerts Page Header")
-        super().__init__(page, unique_element, "JavaScript Alerts Page")
+        header_locator = Label(page, page.locator('h3:has-text("JavaScript Alerts")'), "JavaScript Alerts Page Header")
+        super().__init__(page, header_locator, "JavaScript Alerts Page")
 
-        self._js_alert_button = Button(page, page.get_by_role("button", name="Click for JS Alert"), "JS Alert button")
-        self._result_message_lbl = Label(page, page.locator("#result"), "Result message")
+        self._js_alert_button = Button(page, page.locator('[onclick="jsAlert()"]'), "Click for JS Alerts Button")
+        self._js_prompt_button = Button(page, page.locator('[onclick="jsPrompt()"]'), "Click for JS Alerts Button")
+        self._result_message_lbl = Label(page, "#result", "Result TextBox")
 
     @step("Click the JS Alert button")
-    def click_for_js_alert_button(self):
+    def trigger_js_alert(self) -> None:
         self._js_alert_button.click()
 
-    @step("Get displayed result message")
-    def get_result_text(self) -> str:
+    @step("Click the JS Prompt button")
+    def trigger_js_prompt(self) -> None:
+        self._js_prompt_button.click()
+
+    @step("Get displayed Result message")
+    def get_result_message(self) -> str:
         self._result_message_lbl.state.wait_for_displayed()
-        return self._result_message_lbl.get_text()
+        result_msg = self._result_message_lbl.get_text()
+        return result_msg
